@@ -63,11 +63,11 @@ func (c *UDPConnection) Observe(ch chan ObserveMessage) {
 				ch <- NewObserveMessage(msg.GetURIPath(), msg.GetPayload(), msg)
 			}
 			if err != nil {
-				log.Println("Error occured reading UDP", err)
+				log.Println("Error occurred reading UDP", err)
 				close(ch)
 			}
 		} else {
-			log.Println("Error occured reading UDP", err)
+			log.Println("Error occurred reading UDP", err)
 			close(ch)
 		}
 	}
